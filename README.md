@@ -1,6 +1,6 @@
 My App – Next.js AI Project
 
-This project is a Next.js (App Router) application built with TypeScript, Supabase Authentication, and OpenAI AI integration. It demonstrates authentication, protected routes, API routes, and AI-powered features in a modern web application.
+This project is a Next.js (App Router) application built with TypeScript, React.js, Supabase Authentication, and OpenAI AI integration. It demonstrates authentication, protected routes, API routes, and AI-powered features in a modern web application.
 
 This project is suitable for college submission, GitHub portfolio, and learning full-stack development.
 
